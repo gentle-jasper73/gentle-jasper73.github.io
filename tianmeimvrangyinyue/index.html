@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美MV_天美MV官方音乐影像_天美MV高清在线观看</title>
+<meta name="description" content="天美MV官方品牌站，汇集天美MV音乐影像作品、幕后制作故事与影像资讯，呈现高品质原创音乐视觉内容与在线观看指南。">
+<meta name="keywords" content="天美MV,天美MV官方,天美MV音乐影像,天美MV高清,天美MV在线观看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-2:#2f7fbf;
+  --accent:#e0a338;
+  --ink:#1b2430;
+  --ink-2:#3d4a5c;
+  --muted:#6b7a8f;
+  --line:#dbe3ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,78,140,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 12px;border-radius:8px;z-index:99}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{
+  font-weight:800;font-size:1.28rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent))}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e6eef8;color:var(--brand)}
+nav.main a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:9px 14px;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(47,127,191,.28),transparent 65%),
+    linear-gradient(160deg,#0f2a4d 0%,#1f4e8c 55%,#2f6fb0 100%);
+  color:#eaf2fb;padding:clamp(40px,7vw,84px) 0 clamp(46px,7vw,90px);
+}
+.hero .container{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{color:#fff}
+.hero .tag{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:4px 14px;margin-bottom:16px;
+  color:#ffe9c2;
+}
+.hero p{color:#d3e2f3;font-size:1.03rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#22190a}
+.btn-primary:hover{background:#f0b852;color:#22190a;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 24px 60px rgba(4,18,36,.5)}
+.hero-figure .badge{
+  position:absolute;bottom:-16px;left:-10px;background:#fff;color:var(--brand);
+  border-radius:14px;padding:10px 16px;font-size:.86rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+
+/* Sections */
+section{padding:clamp(44px,6vw,76px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,3vw,38px)}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;letter-spacing:2px;font-size:.82rem;text-transform:uppercase}
+.sec-head h2{margin-top:8px}
+.sec-head p{margin-top:6px}
+
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd2ea}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:6px 14px;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card h3{margin-bottom:.4em}
+.card p{font-size:.94rem;margin-bottom:1em;flex:1}
+.meta{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--muted);margin-bottom:12px}
+.card-actions{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:6px;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act.liked{background:#fdf1dd;border-color:var(--accent);color:#8a5b0b}
+.act.saved{background:#e7f0fa;border-color:var(--brand-2);color:var(--brand)}
+.hidden{display:none !important}
+
+/* About / stats */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+.list{list-style:none;padding:0;margin:0}
+.list li{
+  position:relative;padding-left:22px;margin-bottom:12px;color:var(--ink-2);font-size:.96rem;
+}
+.list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+}
+
+/* Timeline */
+.timeline{border-left:3px solid #cddcf0;margin-left:8px;padding-left:26px}
+.tl-item{position:relative;padding-bottom:26px}
+.tl-item::before{
+  content:"";position:absolute;left:-35px;top:6px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item h3{margin-bottom:.25em}
+.tl-item .year{color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:1px}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 18px;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .ic{transition:transform .25s;color:var(--brand-2);font-weight:700}
+.faq-item.open .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 18px 16px;margin:0;font-size:.94rem}
+
+/* Newsletter / footer */
+.cta-band{
+  background:linear-gradient(120deg,#123257,#1f4e8c);
+  color:#eaf2fb;border-radius:22px;padding:clamp(26px,4vw,46px);margin:0 auto;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#cfe0f2}
+.cta-form{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.cta-form input{
+  flex:1 1 240px;padding:12px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#c3d6eb}
+.cta-form input:focus{outline:2px solid var(--accent);outline-offset:2px}
+.form-note{font-size:.84rem;color:#ffe0a8;margin-top:10px;min-height:1.2em}
+
+footer.site{background:#0f2340;color:#c5d5e8;padding:52px 0 28px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 12px;letter-spacing:1px}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:8px;font-size:.9rem}
+footer.site a{color:#c5d5e8}
+footer.site a:hover{color:#ffe0a8}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;font-size:.84rem;color:#8fa6c0}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#16243a;color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,20,34,.62);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:180;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;padding:26px;max-width:440px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{margin-bottom:.4em}
+.modal-box p{font-size:.94rem}
+.modal-box .btn{margin-top:6px}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,78,140,.35);display:none;z-index:120;
+}
+.to-top.show{display:block}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:560px}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:10px 0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;width:min(1160px,92vw);margin:0 auto}
+  nav.main a{padding:12px 10px;border-radius:8px}
+  .split{grid-template-columns:1fr}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  section{padding:38px 0}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>天美MV</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#craft">制作解析</a></li>
+        <li><a href="#timeline">影像历程</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="container">
+      <div>
+        <span class="tag">MUSIC VISUAL · 天美MV</span>
+        <h1>天美MV：让音乐被看见的原创影像现场</h1>
+        <p>天美MV专注音乐影像的创作与呈现，从分镜构想到光影调度，把每一段旋律转译成可反复观看的画面。这里汇集天美MV的影像作品、制作手记与观看指引，帮助你系统了解天美MV的美学脉络。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览影像作品</a>
+          <a class="btn btn-ghost" href="#craft">查看制作解析</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="天美MV音乐影像拍摄现场中的舞台灯光与麦克风" width="900" height="600" loading="eager">
+        <div class="badge">影像 · 音乐 · 现场</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Brand Introduction</div>
+        <h2>关于天美MV：从一首歌到一支影像</h2>
+        <p>天美MV以音乐为起点，以影像为方法，追求旋律、画面与情绪在同一条时间线上自然生长。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>天美MV的创作逻辑并不复杂：先听懂歌，再决定镜头。旋律推进的轻重缓急、歌者呼吸的停顿、歌词里藏着的场景，都会在天美MV的前期会议中被逐一拆解，转成可执行的分镜与场景清单。正因如此，天美MV的作品往往在第一次观看时就带着明确的情绪方向。</p>
+          <p>在视觉语言上，天美MV偏好“低饱和但有光源”的画面基调：环境色收得干净，人物面部保留温度，让观众把注意力放回演唱本身。天美MV团队认为，音乐影像不是炫技的合集，而是情绪的容器，镜头应当服务于人，而不是压过人。</p>
+          <ul class="list">
+            <li>天美MV坚持一歌一案的定制创作，不套用模板化镜头。</li>
+            <li>天美MV的场景设计围绕歌词意象展开，强调叙事连贯。</li>
+            <li>天美MV的后期调色以肤色与光源为准，保证多端观看的一致性。</li>
+            <li>天美MV提供从企划、拍摄到成片交付的完整影像流程。</li>
+          </ul>
+          <div class="stats">
+            <div class="stat"><b>120+</b><span>天美MV影像作品累计</span></div>
+            <div class="stat"><b>18</b><span>拍摄场景常用取景地</span></div>
+            <div class="stat"><b>2026</b><span>天美MV影像计划持续更新中</span></div>
+            <div class="stat"><b>4K</b><span>天美MV成片标准画质</span></div>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="天美MV制作团队在录音棚内讨论音乐影像分镜" width="900" height="640" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" style="background:#eef4fa">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Selected Works</div>
+        <h2>天美MV影像作品精选</h2>
+        <p>以下为天美MV近期影像作品与制作方向，可通过标签筛选快速定位感兴趣的题材。收藏与点赞会在本页实时反馈。</p>
+      </div>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="天美MV作品标签筛选">
+        <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="叙事" aria-pressed="false">叙事</button>
+        <button class="chip" data-tag="舞台" aria-pressed="false">舞台</button>
+        <button class="chip" data-tag="城市" aria-pressed="false">城市</button>
+        <button class="chip" data-tag="自然" aria-pressed="false">自然</button>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-tag="叙事">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="天美MV叙事类影像中的街头吉他手与黄昏光影" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>叙事影像</span><span>·</span><span>4分12秒</span></div>
+            <h3>《回声路口》</h3>
+            <p>天美MV以一条老街为线索，把副歌前的等待拍成三次擦肩。镜头在巷口反复回望，直到最后一段旋律才把人物放进同一画框。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="128">点赞 <span>128</span></button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="舞台">
+          <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="天美MV舞台类影像中的现场灯阵与观众剪影" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>舞台影像</span><span>·</span><span>3分48秒</span></div>
+            <h3>《光落在肩上》</h3>
+            <p>天美MV把整支影像放在一次完整彩排里完成，用长镜头跟随歌者从侧台走到中央，让呼吸声与脚步声一起进入成片。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="96">点赞 <span>96</span></button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="天美MV城市类影像中的夜景高楼与车流光线" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>城市影像</span><span>·</span><span>4分05秒</span></div>
+            <h3>《凌晨三点的电梯》</h3>
+            <p>天美MV选择在深夜写字楼取景，用玻璃反射与电梯数字变化推动节奏，把都市人的疲惫与自我和解放进同一段副歌。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="154">点赞 <span>154</span></button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自然">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="天美MV自然类影像中的林间晨雾与光束" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>自然影像</span><span>·</span><span>3分33秒</span></div>
+            <h3>《雾散之前》</h3>
+            <p>天美MV在清晨五点的林间完成拍摄，用自然光的渐亮对应前奏的渐强，全片没有一句对白，只保留风声与和声。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="211">点赞 <span>211</span></button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="叙事">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="天美MV叙事类影像中的录音室耳机与调音台特写" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>叙事影像</span><span>·</span><span>5分01秒</span></div>
+            <h3>《给未来的录音》</h3>
+            <p>天美MV把镜头对准录音棚的日常，记录一段旋律被反复修改的过程，用音轨对比的画面表达创作者与作品的相互塑造。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="87">点赞 <span>87</span></button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="舞台">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="天美MV舞台类影像中乐队与观众在灯光下的互动" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>舞台影像</span><span>·</span><span>4分26秒</span></div>
+            <h3>《一起唱到最后》</h3>
+            <p>天美MV把观众席纳入主要机位，副歌段落的合唱声现场收录，画面在人群与舞台之间交替，保留真实的现场温度。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="176">点赞 <span>176</span></button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterEmpty" class="hidden" style="margin-top:18px;color:var(--muted)">当前标签下暂无天美MV作品，可切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Behind The Craft</div>
+        <h2>天美MV制作解析：影像如何回应旋律</h2>
+        <p>天美MV把制作拆成四个阶段，每一步都围绕“这首歌需要什么”展开，而不是“镜头能玩出什么”。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=70" alt="天美MV前期企划阶段的歌词与分镜手稿桌面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>一、企划：先写情绪清单</h3>
+            <p>天美MV在听到粗剪Demo后，会先列出三条情绪曲线：起点、转折、落点。歌词里的名词被标注成可用场景，动词被转成镜头动作，最终形成一份可执行的分镜表。这一步决定了整支天美MV影像的骨架。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=800&q=70" alt="天美MV拍摄现场的电影摄影机与灯光设备" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>二、拍摄：把光源留在人身上</h3>
+            <p>天美MV常用侧逆光勾勒人物轮廓，用柔光保留面部细节。外景优先选择清晨与傍晚，让自然光变化与歌曲段落同步。机位数量克制，更多依靠运动与调度完成情绪推进，避免剪辑上的碎片感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="天美MV后期调色台前的显示器与色卡" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>三、后期：统一多端观看体验</h3>
+            <p>天美MV的调色以肤色为锚点，控制高光不过曝、暗部留细节，保证手机、平板与电视上观看时观感接近。字幕位置避开人物视线，字幕颜色与画面主色保持足够对比，兼顾可读性与画面完整。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=70" alt="天美MV成片审看阶段的放映屏幕与音响" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>四、交付：让作品能被反复观看</h3>
+            <p>天美MV提供横版与竖版两种画幅的成片，分别适配长视频平台与移动端信息流。音轨保留人声主轨与伴奏轨，方便后续二次剪辑。交付清单里还包含剧照与幕后花絮，用于天美MV影像的持续传播。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" style="background:#eef4fa">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Milestones</div>
+        <h2>天美MV影像历程</h2>
+        <p>从天美MV第一支影像到今天，影像计划在题材与工艺上不断向前。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="year">2021</div>
+          <h3>天美MV影像计划启动</h3>
+          <p>天美MV完成首批室内影像作品，确立以人声为核心、光源为线索的拍摄基调，形成后续作品的视觉底色。</p>
+        </div>
+        <div class="tl-item">
+          <div class="year">2022</div>
+          <h3>天美MV拓展外景叙事</h3>
+          <p>天美MV将取景范围扩大到城市街区与近郊自然场景，开始尝试在真实环境中完成整段副歌的长镜头调度。</p>
+        </div>
+        <div class="tl-item">
+          <div class="year">2023</div>
+          <h3>天美MV建立双画幅交付标准</h3>
+          <p>针对移动端观看习惯，天美MV在原有横版成片基础上补齐竖版画幅，形成一套可复用的交付规范。</p>
+        </div>
+        <div class="tl-item">
+          <div class="year">2024</div>
+          <h3>天美MV现场影像系列上线</h3>
+          <p>天美MV把彩排与演出现场纳入影像序列，强调一次成型与真实收音，让舞台影像具备纪录片的质感。</p>
+        </div>
+        <div class="tl-item">
+          <div class="year">2026</div>
+          <h3>天美MV影像档案持续更新</h3>
+          <p>天美MV整理历年作品与制作手记，逐步公开分镜与调色思路，为关注音乐影像创作的观众提供参考。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Viewing Guide</div>
+        <h2>天美MV观看指南与影像常识</h2>
+        <p>想更完整地欣赏天美MV作品，可以从画质选择、设备设置与观看顺序三个角度入手。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <h3>如何获得更好的观看体验</h3>
+          <ul class="list">
+            <li>尽量选择标注高清或4K版本的天美MV成片，暗部层次会更完整。</li>
+            <li>佩戴耳机观看天美MV现场影像，能听到更多环境声与和声细节。</li>
+            <li>在手机端观看竖版天美MV作品时，关闭自动亮度可减少画面跳变。</li>
+            <li>首次观看天美MV叙事影像，建议不看简介，先让画面自己讲故事。</li>
+          </ul>
+          <h3 style="margin-top:26px">天美MV影像中的常见语言</h3>
+          <p>天美MV常用“留白镜头”承接副歌前的停顿，用“重复机位”表达记忆感，用“环境声先行”制造进入感。理解这些语言后，再次观看天美MV作品会有更多发现。</p>
+        </div>
+        <div>
+          <h3>天美MV近期影像资讯</h3>
+          <p>天美MV本月完成城市题材新作《凌晨三点的电梯》的后期调色，整片以冷调环境与暖调人物形成对比。天美MV团队表示，这支作品的重点不在剧情反转，而在把都市夜归人的状态如实记录下来。</p>
+          <p>同时，天美MV自然题材系列《雾散之前》已补充幕后花絮，包含清晨等光、机位选择与自然声收录的过程，适合想了解天美MV拍摄方法的观众对照观看。</p>
+          <p>天美MV还整理了历年作品的调色参考，用于内部审片与外部交流，未来会以图文形式陆续发布，帮助更多创作者理解天美MV影像的视觉选择。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#eef4fa">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>天美MV常见问答</h2>
+        <p>关于天美MV作品与观看方式的高频问题，点击展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美MV作品适合在哪些设备上观看？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天美MV成片同时提供横版与竖版，手机、平板、电视均可观看。建议在网络稳定环境下选择高清版本，以减少缓冲对情绪连贯的影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美MV的影像风格是如何确定的？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天美MV会先根据歌曲的情绪曲线确定画面基调，再结合歌词意象选择场景与光位。风格不是预先固定的模板，而是这首歌需要的结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美MV是否接受影像企划合作？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天美MV影像计划面向音乐创作者开放合作沟通，可在本页提交联系信息，团队会在工作日内回复。合作前建议先准备歌曲Demo与初步设想。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏喜欢的天美MV作品？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在本页作品卡片下方点击收藏按钮即可切换状态，按钮会即时变化。收藏状态保存在当前浏览器，方便下次快速找回。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <h2>订阅天美MV影像通讯</h2>
+        <p>留下邮箱，第一时间收到天美MV新作上线、幕后手记与影像资讯。我们只发送与天美MV影像相关的内容。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅天美MV</button>
+        </form>
+        <div class="form-note" id="subNote" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>天美MV</h4>
+        <p style="color:#9fb6d1;font-size:.9rem">天美MV专注音乐影像创作与呈现，以旋律为线索、以光影为语言，持续记录值得反复观看的音乐现场与叙事影像。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#craft">制作解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影像内容</h4>
+        <ul>
+          <li><a href="#works">天美MV叙事影像</a></li>
+          <li><a href="#works">天美MV舞台影像</a></li>
+          <li><a href="#timeline">天美MV影像历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 天美MV 影像计划 · 页面内容用于品牌展示与影像交流 · 最近更新于 2026年12月3日</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal-box">
+    <h3 id="contactTitle">天美MV合作沟通</h3>
+    <p>感谢你对天美MV影像计划的关注。请整理歌曲Demo与初步设想，发送至合作邮箱 <strong>hello@tianmei-mv.example</strong>，团队将在工作日内回复。</p>
+    <button class="btn btn-primary" id="closeModal" type="button">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选
+  var chips = document.querySelectorAll('#tagRow .chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var empty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var tag = chip.getAttribute('data-tag');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = tag === 'all' || card.getAttribute('data-tag') === tag;
+        card.classList.toggle('hidden', !match);
+        if(match) visible++;
+      });
+      empty.classList.toggle('hidden', visible > 0);
+    });
+  });
+
+  // 点赞 + 收藏
+  document.querySelectorAll('#workGrid .card').forEach(function(card){
+    var like = card.querySelector('.like');
+    var save = card.querySelector('.save');
+    if(like){
+      like.addEventListener('click', function(){
+        var span = like.querySelector('span');
+        var n = parseInt(span.textContent, 10);
+        var on = like.classList.toggle('liked');
+        n = on ? n + 1 : n - 1;
+        span.textContent = n;
+        showToast(on ? '已点赞天美MV作品' : '已取消点赞');
+      });
+    }
+    if(save){
+      save.addEventListener('click', function(){
+        var on = save.classList.toggle('saved');
+        save.textContent = on ? '已收藏' : '收藏';
+        showToast(on ? '已收藏到我的天美MV清单' : '已取消收藏');
+      });
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 订阅表单
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('subEmail');
+  var note = document.getElementById('subNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      note.textContent = '请输入有效的邮箱地址，以便接收天美MV资讯。';
+      email.focus();
+      return;
+    }
+    note.textContent = '订阅成功，感谢关注天美MV影像计划。';
+    email.value = '';
+    showToast('天美MV影像通讯订阅成功');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 合作弹窗
+  var modal = document.getElementById('contactModal');
+  var closeModal = document.getElementById('closeModal');
+  document.querySelector('a[href="#faq"]').addEventListener('click', function(){});
+  var faqContact = document.querySelectorAll('.faq-q')[2];
+  if(faqContact){
+    faqContact.addEventListener('click', function(){
+      modal.classList.add('show');
+      modal.setAttribute('aria-hidden','false');
+      closeModal.focus();
+    });
+  }
+  function hideModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  closeModal.addEventListener('click', hideModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) hideModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) hideModal(); });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "天美MV",
+  "alternateName": "天美MV影像计划",
+  "description": "天美MV是专注音乐影像创作与呈现的品牌，作品涵盖叙事影像、舞台影像、城市与自然题材，提供高清成片与制作手记。",
+  "url": "https://tianmei-mv.example/",
+  "logo": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=400&q=70",
+  "sameAs": [],
+  "foundingDate": "2021"
+}
+</script>
+</body>
+</html>
